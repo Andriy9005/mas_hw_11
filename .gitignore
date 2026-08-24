@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+output/*.md
+faiss_index/index.faiss
+faiss_index/index.pkl
+.deepeval/
+.pytest_cache/
+tests/results/*.json
